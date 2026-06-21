@@ -110,27 +110,7 @@ export default function ResultCard({ result }) {
       )}
 
       {/* ── Related Problems ── */}
-      {result.relatedProblems?.length > 0 && (
-        <div className="rc-section">
-          <div className="rc-section-label">
-            <span className="rc-section-dot" />
-            Related Problems
-          </div>
-          <div className="rc-related">
-            {result.relatedProblems.map((p, i) => (
-              <a
-                key={i}
-                className="rc-related-chip"
-                href={`https://leetcode.com/problems/${p.toLowerCase().replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "")}/`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {p} ↗
-              </a>
-            ))}
-          </div>
-        </div>
-      )}
+      
     </div>
   );
 }

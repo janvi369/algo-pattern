@@ -62,9 +62,7 @@ export default function App() {
           <span className="nav-logo">⟨algo⟩</span>
           <span className="nav-name">Pattern Trainer</span>
         </div>
-        <div className="nav-right">
-          <span className="nav-badge">GPT-4o</span>
-        </div>
+        
       </nav>
 
       <main className="main">
